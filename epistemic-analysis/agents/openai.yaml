@@ -1,0 +1,4 @@
+interface:
+  display_name: "Epistemic Analysis"
+  short_description: "Evaluate claims, evidence, and reasoning consistently"
+  default_prompt: "Apply epistemic analysis to the provided material."
